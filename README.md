@@ -27,13 +27,13 @@ Java Web застосунок для бронювання квитків на у
 
 ## Налаштування бази даних
 
-Створи базу даних PostgreSQL:
+Створіть базу даних PostgreSQL:
 
 ```sql
 CREATE DATABASE booking_ticket;
 ```
 
-Після цього в SQL Console виконай:
+Після цього в SQL Console виконайте:
 
 ```sql
 CREATE TABLE users (
@@ -79,7 +79,7 @@ INSERT INTO events (title, price, available_tickets) VALUES
 src/main/resources/application.properties
 ```
 
-Перед запуском вкажи свій пароль PostgreSQL:
+Перед запуском вкажіть свій пароль PostgreSQL:
 
 ```properties
 db.driver=org.postgresql.Driver
@@ -98,11 +98,11 @@ db.password=твій_пароль
 
 ## Запуск через IntelliJ IDEA
 
-1. Відкрий проєкт в IntelliJ IDEA.
-2. Додай Tomcat Server Local configuration.
-3. У вкладці `Deployment` додай artifact `booking-tickets:war exploded`.
-4. Запусти Tomcat.
-5. Відкрий URL, який покаже IntelliJ, наприклад:
+1. Відкрийте проєкт в IntelliJ IDEA.
+2. Додайте Tomcat Server Local configuration.
+3. У вкладці `Deployment` додайте artifact `booking-tickets:war exploded`.
+4. Запустіть Tomcat.
+5. Відкрийте URL, який покаже IntelliJ, наприклад:
 
 ```text
 http://localhost:8080/booking_tickets_war_exploded/
