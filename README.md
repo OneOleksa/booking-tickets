@@ -88,13 +88,6 @@ db.user=postgres
 db.password=твій_пароль
 ```
 
-Також значення можна передати через VM options:
-
-```text
--Ddb.url=jdbc:postgresql://localhost:5432/booking_ticket
--Ddb.user=postgres
--Ddb.password=твій_пароль
-```
 
 ## Запуск через IntelliJ IDEA
 
